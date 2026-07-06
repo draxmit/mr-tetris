@@ -2,7 +2,7 @@
 
 > A complete, playable **Tetris**, hand-built in C++ (no game engine, no libraries) as the technical
 > qualifier for **New Assistant Recruitment (NAR)** — the competitive selection to become a
-> **junior laboratory assistant** at BINUS. **Solo.**
+> **junior laboratory assistant** at my university. **Solo.**
 
 ## The story
 Becoming a lab assistant at my university means passing **NAR**, a recruitment gauntlet where candidates
