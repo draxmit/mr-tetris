@@ -1,0 +1,6 @@
+*.exe
+*.o
+*.out
+a.out
+*.dat
+user*.txt
